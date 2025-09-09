@@ -1,0 +1,134 @@
+body{
+    background-color:floralwhite;
+    padding: 20px;
+}
+h1{
+    color:#222;
+    text-align: center;
+    font-size: 30px;
+}
+h1:hover{
+    text-decoration: underline;
+}
+p{
+    text-align: center;
+    font-size: 15px;
+}
+nav{
+    text-align: center;
+}
+nav a{
+    margin: 0 18px;
+    padding: 8px;
+    font-weight: bold;
+    color: rgb(30 98 214);
+    border-radius: 5px;
+    font-size: 18x;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    transition: transform 2s;
+}
+nav a:hover{
+    transform: translateY(3px);
+    background-color: rgb(31 138 237);
+    color: floralwhite;
+}
+hr{
+    margin: 30px;
+    width: 1000px;
+    border-top: 2px solid;
+}
+section{
+    background-color: aliceblue;
+    width: 1000px;
+    margin: 30px;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(252,116,202,0.208);
+}
+figure{
+    text-align: center;
+}
+figure img{
+    border-radius: 100%;
+    border: 5px solid lightgoldenrodyellow;
+}
+figcaption{
+    font-size: 25px;
+    font-weight: bold;
+}
+section h2{
+    border-bottom: 2px solid lightcyan;
+    padding-bottom: 10px;
+    font-size: 18px;
+}
+article{
+    background-color: #e7fafc;
+    padding: 20x;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px lightblue;
+    border-left: 4px solid lightyellow;
+    margin-bottom: 15px;
+}
+h3{
+    font-size: 18px;
+    color: rgb(35,35,233);
+    font-family:Arial, Helvetica, sans-serif ;
+    font-weight: lighter;
+}
+details{
+    margin-top: 10px;
+}
+summary{
+    font-size: 12px;
+    font-weight: bold;
+    color: black;
+}
+a{
+    text-decoration: none;
+}
+li{
+    background-color: lightyellow;
+    border-radius: 5px;
+    padding: 18px;
+    margin: 20px 0;
+    text-align: left;
+    font-size: 12px;
+    font-family:Arial, Helvetica, sans-serif ;
+}
+li:hover{
+    background-color: rgb(238,238,191);
+}
+span{
+    font-weight: bold;
+    font-size: 15px;
+}
+ul{
+    list-style-type: none;
+}
+ol{
+    list-style-type: none;
+}
+body p:hover{
+    text-decoration: solid;
+}
+form{
+    text-align: center;
+}
+input,textarea{
+    width: 100%;
+    padding: 5px;
+}
+form{
+    font-size: 15px;
+}
+button{
+    margin-left: 25px;
+    padding: 10px;
+    background-color: rgb(100, 129, 156);
+    font-weight: bold;
+    border-radius: 10px;
+}
+button:hover{
+    background-color: rgd(75,154,227);
+    color: ghostwhite;
+}
